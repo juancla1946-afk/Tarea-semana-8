@@ -1,0 +1,5 @@
+1. Desconfiar de correos sospechosos
+2. Realizar copias de seguridad
+3. cerrar sesiones cuando se compartan dispositivos 
+4. configuracion de privacidad 
+5. Utilizar redes seguras 

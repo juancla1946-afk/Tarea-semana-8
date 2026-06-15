@@ -1,0 +1,10 @@
+La informacion generada por estos comandos en la terminal son la muestra de informacion general
+y la informacion del sistema operativo 
+Nomnre 
+Nombre host
+version
+Fecha y hora 
+
+Por que es util conocer la informacion del sistema cuando se administra un servidor
+permite identificar el sistema operativo, verificar el procesamiento que se viene usando
+diagnostico y solucion de problemas y comprobar herramientas de software
